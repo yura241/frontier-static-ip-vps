@@ -1,0 +1,1 @@
+# frontier-static-ip-vps
